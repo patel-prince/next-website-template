@@ -1,26 +1,134 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --hero-surface: #dfe5e7;
+  --foreground: #1e293b;
+  --muted: #f2f8f4;
+  --muted-foreground: #52635a;
+  --card: #ffffff;
+  --border: #dce8e0;
+  --primary: #268a4d;
+  --primary-hover: #1e733f;
+  --primary-foreground: #ffffff;
+  --teal-card: #1b6d65;
+  --mint-card: #c2ede0;
+  --mint-soft: #eaf6ef;
+  --footer-bg: #353b42;
+  --footer-foreground: #f1f5f9;
+  --footer-muted: #cbd5e1;
+}
+
+.dark {
+  --background: #0b110e;
+  --hero-surface: #121b17;
+  --foreground: #edf4ef;
+  --muted: #131e19;
+  --muted-foreground: #9fb3a8;
+  --card: #121c17;
+  --border: #22342b;
+  --primary: #2ca05a;
+  --primary-hover: #23884b;
+  --primary-foreground: #ffffff;
+  --teal-card: #155852;
+  --mint-card: #1a3a2f;
+  --mint-soft: #13251e;
+  --footer-bg: #070b09;
+  --footer-foreground: #e2ede6;
+  --footer-muted: #93a79c;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-hero-surface: var(--hero-surface);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-teal-card: var(--teal-card);
+  --color-mint-card: var(--mint-card);
+  --color-mint-soft: var(--mint-soft);
+  --color-footer-bg: var(--footer-bg);
+  --color-footer-foreground: var(--footer-foreground);
+  --color-footer-muted: var(--footer-muted);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes breezeDrift {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: translateY(0) scaleY(1);
+  }
+  50% {
+    opacity: 0.78;
+    transform: translateY(8px) scaleY(1.04);
+  }
+}
+
+.animate-hero-up {
+  animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-up-delay-1 {
+  animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.animate-hero-up-delay-2 {
+  animation: heroFadeUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+.animate-breeze {
+  animation: breezeDrift 5.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-hero-up,
+  .animate-hero-up-delay-1,
+  .animate-hero-up-delay-2,
+  .animate-breeze {
+    animation: none !important;
+  }
 }

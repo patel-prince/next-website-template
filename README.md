@@ -1,36 +1,126 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EcoBreeze — Next.js Service Website Template
+
+A commercial-ready, full-width home service website template built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **React Icons (`react-icons/lu`)**, and **Zod**.
+
+Designed for residential AC cleaning, HVAC hygiene, and eco-friendly home service businesses.
+
+## Features
+
+- **Full-Width Responsive Layout**: Sticky two-tier header with morphing mobile navigation drawer, light & dark mode toggle (`ThemeToggle`), hero banner with curved wave transition, and dark charcoal footer.
+- **High-Converting Sections**:
+  - Colored benefit cards + impact metrics strip
+  - Split _"Essential Clean"_ spotlight card
+  - Interactive **Before / After** evaporator coil comparison slider (mouse, touch, and keyboard accessible)
+  - **4-Step Hydro-Wash** process section
+  - Flat-rate **Service Packages** + **Instant Quote Estimator** (`src/lib/quote.ts`) with URL pre-fill to `/contact`
+  - **Service Area Coverage** ZIP grid, 5-star **Homeowner Reviews**, and smooth **FAQ** accordion
+- **Production Booking Form & API**:
+  - Client & server validation powered by **Zod** (`src/lib/booking.ts`)
+  - Honeypot spam protection & per-IP rate limiting (`src/lib/rate-limit.ts`)
+  - Optional webhook (`BOOKING_WEBHOOK_URL`) and Resend email (`RESEND_API_KEY`) delivery
+- **SEO & Accessibility Ready**:
+  - Dynamic `sitemap.xml`, `robots.txt`, `opengraph-image`, and `HVACBusiness` JSON-LD schema
+  - Skip-to-content link, `focus-visible` outlines, `error.tsx`, `loading.tsx`, `not-found.tsx`, plus `/about`, `/contact`, `/privacy`, and `/terms`
 
 ## Getting Started
 
-First, run the development server:
+1. **Install dependencies**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+   ```bash
+   npm install
+   ```
+
+2. **Configure environment variables**
+
+   ```bash
+   cp .env.example .env.local
+   ```
+
+   Update `NEXT_PUBLIC_SITE_URL` to your production domain, and optionally configure `BOOKING_WEBHOOK_URL` or `RESEND_API_KEY`.
+
+3. **Run the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+   Open [http://localhost:3000](http://localhost:3000).
+
+## Customization
+
+- **Brand, copy, packages, service areas, legal & team**: Edit [`src/data/site.ts`](src/data/site.ts).
+- **Theme colors & typography**: Edit CSS variables in [`src/app/globals.css`](src/app/globals.css).
+- **Images**: Replace assets in [`public/images/`](public/images/):
+  - `hero-ac-eco.jpg` — Hero banner
+  - `essential-clean.jpg` — Spotlight card photo
+  - `before-coil.jpg` / `after-coil.jpg` — Before & after comparison slider
+
+## Project Structure
+
+```text
+public/images/
+├── after-coil.jpg
+├── before-coil.jpg
+├── essential-clean.jpg
+└── hero-ac-eco.jpg
+src/
+├── app/
+│   ├── about/page.tsx
+│   ├── api/contact/route.ts
+│   ├── contact/page.tsx
+│   ├── error.tsx
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── loading.tsx
+│   ├── not-found.tsx
+│   ├── opengraph-image.tsx
+│   ├── page.tsx
+│   ├── privacy/page.tsx
+│   ├── robots.ts
+│   ├── sitemap.ts
+│   └── terms/page.tsx
+├── components/
+│   ├── sections/
+│   │   ├── BeforeAfterSection.tsx
+│   │   ├── BenefitsSection.tsx
+│   │   ├── FaqSection.tsx
+│   │   ├── HeroSection.tsx
+│   │   ├── PackagesSection.tsx
+│   │   ├── ProcessSection.tsx
+│   │   ├── QuoteEstimatorSection.tsx
+│   │   ├── ServiceAreaSection.tsx
+│   │   ├── SpotlightSection.tsx
+│   │   ├── TestimonialsSection.tsx
+│   │   └── TrustStripSection.tsx
+│   ├── ContactForm.tsx
+│   ├── Footer.tsx
+│   ├── Icons.tsx
+│   ├── Navbar.tsx
+│   └── Reveal.tsx
+├── data/
+│   └── site.ts
+└── lib/
+    ├── booking.ts
+    ├── quote.ts
+    └── rate-limit.ts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Scripts
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `npm run dev` — Start development server
+- `npm run build` — Build for production
+- `npm run start` — Serve production build
+- `npm run lint` — Run ESLint
+- `npm run typecheck` — Run TypeScript compiler check
+- `npm run test` — Run Vitest unit & API tests
+- `npm run format` — Format code with Prettier
+- `npm run format:check` — Verify Prettier formatting
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment
 
-## Learn More
+Deploy directly on Vercel, Netlify, or any Node.js host:
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+npm run start
+```
