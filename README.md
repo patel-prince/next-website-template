@@ -124,3 +124,31 @@ Deploy directly on Vercel, Netlify, or any Node.js host:
 npm run build
 npm run start
 ```
+
+## Credits & Third-Party Assets
+
+### Frameworks & Libraries
+
+- **Next.js** — https://nextjs.org/ (MIT License)
+- **React & React DOM** — https://react.dev/ (MIT License)
+- **Tailwind CSS** — https://tailwindcss.com/ (MIT License)
+- **Zod** — https://zod.dev/ (MIT License)
+- **Vitest** — https://vitest.dev/ (MIT License)
+
+### Fonts
+
+- **Geist & Geist Mono** — Loaded via `next/font/google` (SIL Open Font License 1.1) — https://vercel.com/font
+
+### Icons
+
+- **React Icons** — https://react-icons.github.io/react-icons/ (MIT License)
+- **Lucide Icons (`react-icons/lu`)** — https://lucide.dev/ (ISC License)
+
+### Demo Images
+
+> **Note for Marketplace Buyers:** Demo preview images are for showcase purposes only and are not included in the downloadable package (replace with your own licensed photos in `public/images/`).
+
+- Hero AC Banner (`public/images/hero-ac-eco.jpg`) — _Add your Adobe Stock / Unsplash / Pexels URL here_
+- Essential Clean Spotlight (`public/images/essential-clean.jpg`) — _Add your Adobe Stock / Unsplash / Pexels URL here_
+- Before Cleaning Coil (`public/images/before-coil.jpg`) — _Add your Adobe Stock / Unsplash / Pexels URL here_
+- After Cleaning Coil (`public/images/after-coil.jpg`) — _Add your Adobe Stock / Unsplash / Pexels URL here_
