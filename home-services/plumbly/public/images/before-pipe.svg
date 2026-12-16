@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#ede4d3" />
+  <rect x="44" y="88" width="552" height="244" rx="16" fill="#ffffff" stroke="#425426" stroke-width="4" />
+  <path d="M48 110C120 140 180 118 240 154C305 186 365 130 430 162C495 194 545 140 592 124V92H48V110Z" fill="#8b6b4a" />
+  <path d="M48 312C115 276 190 302 260 264C325 228 388 286 452 252C515 218 558 272 592 288V328H48V312Z" fill="#73563a" />
+  <circle cx="220" cy="212" r="24" fill="#5e452d" />
+  <circle cx="400" cy="198" r="20" fill="#5e452d" />
+  <text x="320" y="382" text-anchor="middle" fill="#425426" font-family="monospace" font-size="14" font-weight="bold">CLOGGED DRAIN · GREASE &amp; MINERAL BUILDUP</text>
+</svg>

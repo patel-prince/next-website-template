@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
+  <rect width="480" height="320" fill="#f7f2e8" />
+  <!-- Copper supply pipes -->
+  <path d="M180 28V74M300 28V74M180 48H110V280M300 48H370V280" stroke="#b4693a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Water heater tank -->
+  <rect x="155" y="74" width="170" height="216" rx="18" fill="#ffffff" stroke="#425426" stroke-width="3.5" />
+  <rect x="188" y="114" width="104" height="58" rx="8" fill="#ede4d3" stroke="#425426" stroke-width="2" />
+  <circle cx="240" cy="143" r="16" fill="#425426" />
+  <path d="M240 135C240 135 234 142 234 146C234 149.5 236.7 152 240 152C243.3 152 246 149.5 246 146C246 142 240 135 240 135Z" fill="#f7f2e8" />
+  <rect x="205" y="214" width="70" height="22" rx="11" fill="#425426" />
+</svg>

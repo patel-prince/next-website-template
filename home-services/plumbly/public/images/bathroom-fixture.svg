@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
+  <rect width="480" height="320" fill="#f7f2e8" />
+  <!-- Mirror -->
+  <rect x="148" y="26" width="184" height="126" rx="63" fill="#ffffff" stroke="#425426" stroke-width="3.5" />
+  <line x1="184" y1="68" x2="220" y2="48" stroke="#d9ceb9" stroke-width="3" stroke-linecap="round" />
+  <!-- Faucet -->
+  <path d="M240 206V168C240 154 252 146 266 146C278 146 286 154 286 166" stroke="#425426" stroke-width="10" stroke-linecap="round" />
+  <circle cx="204" cy="198" r="10" fill="#425426" />
+  <!-- Sink basin -->
+  <path d="M126 208H354C354 246 322 272 280 272H200C158 272 126 246 126 208Z" fill="#ffffff" stroke="#425426" stroke-width="3.5" />
+  <rect x="226" y="272" width="28" height="48" fill="#d9ceb9" stroke="#425426" stroke-width="2.5" />
+</svg>

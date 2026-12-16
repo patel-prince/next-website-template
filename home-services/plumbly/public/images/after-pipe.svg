@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#ede4d3" />
+  <rect x="44" y="88" width="552" height="244" rx="16" fill="#ffffff" stroke="#425426" stroke-width="4" />
+  <rect x="54" y="102" width="532" height="216" rx="10" fill="#f7f2e8" stroke="#d9ceb9" stroke-width="2" />
+  <path d="M72 156H568" stroke="#425426" stroke-width="4" stroke-opacity="0.6" stroke-linecap="round" />
+  <path d="M72 210H568" stroke="#425426" stroke-width="5" stroke-linecap="round" />
+  <path d="M72 264H568" stroke="#425426" stroke-width="4" stroke-opacity="0.6" stroke-linecap="round" />
+  <path d="M250 194L270 210L250 226" stroke="#425426" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M390 194L410 210L390 226" stroke="#425426" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="320" y="382" text-anchor="middle" fill="#425426" font-family="monospace" font-size="14" font-weight="bold">CLEAN FLOW · PROFESSIONALLY CLEARED</text>
+</svg>

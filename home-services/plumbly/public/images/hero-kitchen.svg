@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none">
+  <rect width="560" height="400" fill="#f7f2e8" />
+  <!-- Window & sunlit kitchen backsplash -->
+  <rect x="330" y="34" width="190" height="120" rx="10" fill="#ffffff" stroke="#d9ceb9" stroke-width="3" />
+  <line x1="425" y1="34" x2="425" y2="154" stroke="#d9ceb9" stroke-width="2" />
+  <line x1="330" y1="94" x2="520" y2="94" stroke="#d9ceb9" stroke-width="2" />
+  <!-- Kitchen sink basin & cabinet -->
+  <rect x="60" y="120" width="230" height="240" rx="12" fill="#e6dbc7" stroke="#425426" stroke-width="3" />
+  <rect x="86" y="138" width="178" height="46" rx="6" fill="#d9ceb9" stroke="#425426" stroke-width="2.5" />
+  <!-- P-trap & copper supply pipes -->
+  <path d="M175 184V250C175 274 215 274 215 250V228H262" stroke="#425426" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M118 330V200" stroke="#b4693a" stroke-width="8" stroke-linecap="round" />
+  <path d="M236 330V200" stroke="#b4693a" stroke-width="8" stroke-linecap="round" />
+  <circle cx="118" cy="242" r="9" fill="#425426" />
+  <circle cx="236" cy="242" r="9" fill="#425426" />
+  <!-- Potted plant on counter -->
+  <rect x="442" y="210" width="44" height="40" rx="6" fill="#425426" />
+  <circle cx="464" cy="192" r="20" fill="#6b8048" />
+  <rect x="40" y="250" width="480" height="12" rx="4" fill="#d9ceb9" opacity="0.5" />
+</svg>
