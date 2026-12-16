@@ -151,18 +151,18 @@ export function ServicesAndSurveySection() {
 
           {/* Right 3 cols: Vertical On-Site Assessment Sidebar */}
           <div className="flex flex-col gap-5 lg:col-span-3">
-            <div className="card-palette-petrol rounded-xl p-5 shadow-md">
-              <MapPinIcon className="h-5 w-5 text-[#FFDC7C]" />
-              <h3 className="mt-3 font-serif text-xl font-bold text-white">
+            <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 shadow-sm">
+              <MapPinIcon className="h-5 w-5 text-[var(--brand-ink)]" />
+              <h3 className="mt-3 font-serif text-xl font-bold text-[var(--text-primary)]">
                 On-Site Assessment
               </h3>
-              <p className="mt-2 text-xs leading-relaxed text-white/85">
+              <p className="mt-2 text-xs leading-relaxed text-[var(--text-muted)]">
                 Laser roof measurement, timber moisture check, and itemized
                 written estimate at your property.
               </p>
               <Link
                 href="/contact?service=survey"
-                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#FFDC7C] px-4 py-2.5 text-xs font-bold text-[#2B4D59] transition hover:bg-[#FFAA67]"
+                className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-md bg-[var(--brand-accent)] px-4 py-2.5 text-xs font-bold text-[var(--brand-accent-text)] transition hover:bg-[var(--brand-accent-hover)]"
               >
                 <span>Schedule Visit</span>
                 <ArrowRightIcon className="h-3.5 w-3.5" />
