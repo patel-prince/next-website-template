@@ -148,7 +148,7 @@ export const siteConfig = {
     title: "Experience Taught Us What Really Matters",
     description:
       "Since 2006, we maintain residential and commercial cooling systems with our own certified in-house technicians—never unvetted subcontractors.",
-    imageSrc: "/images/experience-field.svg",
+    imageSrc: "/images/experience-field.jpg",
     imageAlt: "COOLFIX field HVAC technician servicing cooling equipment",
     highlights: [
       {
@@ -205,7 +205,7 @@ export const siteConfig = {
         quote:
           "Most repeat breakdowns happen because a minor capacitor or drain fault was rushed. We verify every reading before packing up.",
         initials: "SA",
-        imageSrc: "/images/tech-sam.svg",
+        imageSrc: "/images/tech-sam.jpg",
       },
       {
         name: "Elena Vance",
@@ -215,7 +215,7 @@ export const siteConfig = {
         quote:
           "Scheduled preventative checks cut emergency summer downtime for our commercial property partners by over 70%.",
         initials: "EV",
-        imageSrc: "/images/tech-elena.svg",
+        imageSrc: "/images/tech-elena.jpg",
       },
       {
         name: "Marcus Chen",
@@ -225,7 +225,7 @@ export const siteConfig = {
         quote:
           "Proper vacuuming, line-set sizing, and airflow balancing on day one add years to your compressor's lifespan.",
         initials: "MC",
-        imageSrc: "/images/tech-marcus.svg",
+        imageSrc: "/images/tech-marcus.jpg",
       },
     ] satisfies TeamTechnician[],
   },

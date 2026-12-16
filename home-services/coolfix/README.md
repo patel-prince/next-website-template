@@ -13,7 +13,7 @@ A dark-industrial, high-contrast **Next.js 16 (App Router)**, **React 19**, **Ty
 - **Interactive Digital Inverter Hero**: Live AC LED readout (`24°C COOLING / AUTO / PM 2.5 GOOD`) with clickable diagnostic callout pins (_Front Panel Filter_, _Multi-Directional Discharge_, _Diagnostic Readout_) and response metrics (`94%`, `47 minutes`).
 - **Bento Proof Strip (`01 - The Proof Strip`)**: `4.9 Rated`, `$20M Covered`, `960 Units Managed`, `85+ Service Partners`, and `Emergency Support`.
 - **Interactive 4-Step Process Dial (`04 - Process`)**: Clickable `01`–`04` visit workflow selector.
-- **Technician Carousel (`05 - Team Members`)**: Interactive technician spotlight with portrait `<Image />` slots (`public/images/tech-*.svg`) and previous/next controls.
+- **Technician Carousel (`05 - Team Members`)**: Interactive technician spotlight with portrait `<Image />` slots (`public/images/tech-*.jpg`) and previous/next controls.
 - **Instant Fault & Error-Code Lookup (`06 - Fault Lookup`)**: Interactive symptom & fault-code checker (`E1`, `E4`, `F0`, `Warm Air`, `Water Leak`) linking straight to `$99` diagnostic booking.
 - **Transparent Pricing (`07 - Pricing`)**: `Diagnostic Visit` (`From $99`), `Standard AC Repair` (`From $189`, Most Booked), `Air Conditioning Installation` (`From $2,490`), plus Commercial Proposal card.
 - **Hardened Booking API (`/api/contact`)**: Zod schema validation, honeypot spam field, per-IP rate limiting, and optional Webhook / Resend integration.
