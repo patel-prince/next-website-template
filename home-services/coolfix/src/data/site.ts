@@ -27,6 +27,13 @@ export interface PricingTier {
   features: string[];
 }
 
+export interface ExperienceSlide {
+  imageSrc: string;
+  imageAlt: string;
+  tag: string;
+  caption: string;
+}
+
 export interface TeamTechnician {
   name: string;
   role: string;
@@ -148,8 +155,29 @@ export const siteConfig = {
     title: "Experience Taught Us What Really Matters",
     description:
       "Since 2006, we maintain residential and commercial cooling systems with our own certified in-house technicians—never unvetted subcontractors.",
-    imageSrc: "/images/experience-field.jpg",
-    imageAlt: "COOLFIX field HVAC technician servicing cooling equipment",
+    slides: [
+      {
+        imageSrc: "/images/experience-field.jpg",
+        imageAlt:
+          "Two COOLFIX technicians inspecting a commercial rooftop AC condenser",
+        tag: "Commercial Condenser",
+        caption: "Rooftop pressure & refrigerant telemetry inspection",
+      },
+      {
+        imageSrc: "/images/experience-diagnostics.jpg",
+        imageAlt:
+          "HVAC technician checking split AC wiring and coils with a digital clamp meter",
+        tag: "Split Diagnostics",
+        caption: "Live inverter amp-draw & coil thermal delta check",
+      },
+      {
+        imageSrc: "/images/experience-install.jpg",
+        imageAlt:
+          "HVAC specialist calibrating a commercial ceiling cassette diffuser",
+        tag: "Airflow Balancing",
+        caption: "Multi-zone ceiling diffuser calibration & commissioning",
+      },
+    ] satisfies ExperienceSlide[],
     highlights: [
       {
         title: "Solutions Built To Keep Running",
