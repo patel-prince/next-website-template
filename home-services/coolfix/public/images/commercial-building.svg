@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" fill="none">
+  <path d="M110 44L176 76V176L110 206L44 176V76L110 44Z" fill="#141414" stroke="#9ca3af" stroke-width="1.6" />
+  <path d="M110 44L176 76L110 108L44 76L110 44Z" fill="#262626" stroke="#fff9f7" stroke-width="1.6" />
+  <path d="M110 108V206" stroke="#9ca3af" stroke-width="1.4" />
+  <!-- Rooftop HVAC unit -->
+  <path d="M110 56L134 68V84L110 96L86 84V68L110 56Z" fill="#1c1c1c" stroke="#ff7b4b" stroke-width="1.5" />
+  <ellipse cx="110" cy="69" rx="11" ry="6" stroke="#fff9f7" stroke-width="1.2" />
+  <!-- Windows -->
+  <path d="M62 102l32 16v14l-32-16zM62 130l32 16v14l-32-16zM158 102l-32 16v14l32-16zM158 130l-32 16v14l32-16z" stroke="#525252" stroke-width="1.4" />
+</svg>
