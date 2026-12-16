@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   CheckIcon,
   ChevronDownIcon,
@@ -17,6 +17,19 @@ export function SpecialtyAndFaqSection() {
   >("water-treatment");
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
+  useEffect(() => {
+    const syncFromHash = () => {
+      if (window.location.hash === "#water-heaters") {
+        setActiveTab("water-heaters");
+      } else if (window.location.hash === "#water-treatment") {
+        setActiveTab("water-treatment");
+      }
+    };
+    syncFromHash();
+    window.addEventListener("hashchange", syncFromHash);
+    return () => window.removeEventListener("hashchange", syncFromHash);
+  }, []);
+
   const currentTab =
     SPECIALTY_TABS.find((t) => t.id === activeTab) ?? SPECIALTY_TABS[0];
 
@@ -26,6 +39,8 @@ export function SpecialtyAndFaqSection() {
       className="bg-[var(--bg-surface)] py-14 sm:py-16"
       aria-labelledby="specialty-heading"
     >
+      <span id="water-treatment" className="sr-only" />
+      <span id="water-heaters" className="sr-only" />
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12">
         {/* Left: Water Treatment & Water Heaters Tabbed Showcase */}
         <div className="lg:col-span-6">

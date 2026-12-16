@@ -40,12 +40,11 @@ export const SITE = {
 };
 
 export const NAV_ITEMS: NavItem[] = [
-  { label: "PLUMBING", href: "#services" },
-  { label: "BATHROOM REMODELING", href: "#remodeling" },
-  { label: "WATER TREATMENT", href: "#specialty" },
-  { label: "WATER HEATERS", href: "#specialty" },
-  { label: "EXCAVATION", href: "#services" },
-  { label: "ABOUT", href: "#about" },
+  { label: "PLUMBING", href: "/#services" },
+  { label: "BATHROOM REMODELING", href: "/#remodeling" },
+  { label: "WATER SYSTEMS", href: "/#specialty" },
+  { label: "EXCAVATION", href: "/#excavation" },
+  { label: "ABOUT", href: "/#about" },
   { label: "CONTACT", href: "/contact" },
 ];
 

@@ -20,6 +20,7 @@
 
   --brand-primary: #7b0f23;
   --brand-primary-hover: #620b1b;
+  --brand-ink: #7b0f23;
   --brand-accent: #f3a11f;
   --brand-accent-hover: #dc8d11;
   --brand-accent-text: #ffffff;
@@ -69,6 +70,23 @@
   --text-muted: #b0b6be;
   --border-subtle: #2e333a;
   --card-bg: #1c1f24;
+  --brand-ink: #f46d84;
+}
+
+[data-mode="dark"][data-theme="navy"] {
+  --brand-ink: #6fa8e8;
+}
+
+[data-mode="dark"][data-theme="forest"] {
+  --brand-ink: #57c496;
+}
+
+[data-mode="dark"][data-theme="copper"] {
+  --brand-ink: #eb8c68;
+}
+
+[data-mode="dark"][data-theme="charcoal"] {
+  --brand-ink: #e5a95c;
 }
 
 html {

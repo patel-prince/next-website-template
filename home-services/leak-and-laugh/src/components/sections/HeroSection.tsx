@@ -85,6 +85,7 @@ export function HeroSection() {
       </SpotlightSurface>
 
       {/* 3-Column Full-Bleed Interactive Service Strip */}
+      <span id="excavation" className="sr-only" />
       <div id="services" className="grid grid-cols-1 md:grid-cols-3">
         {HERO_SERVICE_TILES.map((tile) => {
           const Icon = TILE_ICONS[tile.id as keyof typeof TILE_ICONS];

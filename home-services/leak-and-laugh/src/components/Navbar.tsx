@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import {
   CloseIcon,
@@ -13,10 +14,13 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { NAV_ITEMS, SITE } from "@/data/site";
 
 export function Navbar() {
+  const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeHash, setActiveHash] = useState<string>("");
 
   useEffect(() => {
+    if (pathname !== "/") return;
+
     const ids = ["services", "about", "remodeling", "specialty"];
     const elements = ids
       .map((id) => document.getElementById(id))
@@ -28,15 +32,32 @@ export function Navbar() {
       (entries) => {
         const visible = entries.find((entry) => entry.isIntersecting);
         if (visible?.target.id) {
-          setActiveHash(`#${visible.target.id}`);
+          setActiveHash(`/#${visible.target.id}`);
         }
       },
       { rootMargin: "-35% 0px -55% 0px" }
     );
 
+    const onHashChange = () => {
+      if (window.location.hash) {
+        setActiveHash(`/${window.location.hash}`);
+      }
+    };
+
     elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, []);
+    window.addEventListener("hashchange", onHashChange);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("hashchange", onHashChange);
+    };
+  }, [pathname]);
+
+  const activeNavLabel =
+    pathname === "/contact"
+      ? "CONTACT"
+      : pathname === "/"
+        ? (NAV_ITEMS.find((item) => item.href === activeHash)?.label ?? "")
+        : "";
 
   return (
     <header className="sticky top-0 z-30 border-b border-[var(--border-subtle)] bg-[var(--card-bg)] shadow-xs">
@@ -83,15 +104,16 @@ export function Navbar() {
           className="hidden items-center gap-5 lg:flex"
         >
           {NAV_ITEMS.map((item) => {
-            const isActive = activeHash !== "" && item.href === activeHash;
+            const isActive = activeNavLabel === item.label;
             return (
               <Link
                 key={item.label}
                 href={item.href}
+                onClick={() => setActiveHash(item.href)}
                 className={`border-b-2 py-1 text-[11px] font-bold tracking-wider uppercase transition ${
                   isActive
-                    ? "border-[var(--brand-primary)] text-[var(--brand-primary)]"
-                    : "border-transparent text-[var(--text-primary)] hover:text-[var(--brand-primary)]"
+                    ? "border-[var(--brand-ink)] text-[var(--brand-ink)]"
+                    : "border-transparent text-[var(--text-primary)] hover:text-[var(--brand-ink)]"
                 }`}
               >
                 {item.label}
