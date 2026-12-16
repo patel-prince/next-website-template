@@ -67,7 +67,7 @@ export function ProcessDialSection() {
                   style={{ transform: `rotate(${stepCount * stepAngle}deg)` }}
                   className="pointer-events-none absolute inset-0 rounded-full border-2 border-transparent border-t-primary transition-transform duration-700 ease-out"
                 >
-                  <span className="absolute -top-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rounded-full bg-primary-glow shadow-[0_0_12px_rgba(255,123,75,0.9)]" />
+                  <span className="absolute -top-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rounded-full bg-primary-glow shadow-[0_0_12px_var(--primary-glow)]" />
                 </div>
 
                 {/* Vertical slide + blur-fade step content */}

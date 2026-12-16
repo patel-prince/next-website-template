@@ -30,7 +30,7 @@ export function SpotlightCard({
       onMouseLeave={() => setCoords(null)}
       className={`group relative overflow-hidden rounded-xl border transition-all duration-300 ${
         highlighted
-          ? "border-primary/60 bg-background shadow-[0_12px_40px_rgba(217,78,26,0.12)]"
+          ? "border-primary/60 bg-background shadow-[0_12px_40px_color-mix(in_srgb,var(--primary)_16%,transparent)]"
           : "border-border bg-background/80 hover:border-primary/45"
       } ${className}`}
     >
@@ -48,7 +48,7 @@ export function SpotlightCard({
         style={{
           opacity: coords ? 1 : 0,
           background: coords
-            ? `radial-gradient(320px circle at ${coords.x}px ${coords.y}px, rgba(255, 123, 75, 0.12), transparent 65%)`
+            ? `radial-gradient(320px circle at ${coords.x}px ${coords.y}px, color-mix(in srgb, var(--primary-glow) 15%, transparent), transparent 65%)`
             : undefined,
         }}
         className="pointer-events-none absolute inset-0 transition-opacity duration-300"

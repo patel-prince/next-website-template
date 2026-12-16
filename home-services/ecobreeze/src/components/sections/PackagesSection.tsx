@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CheckIcon } from "@/components/Icons";
 import { Reveal } from "@/components/Reveal";
+import { SpotlightCard } from "@/components/SpotlightCard";
 import { siteConfig } from "@/data/site";
 
 export function PackagesSection() {
@@ -21,12 +22,9 @@ export function PackagesSection() {
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {packagesSection.packages.map((pkg, index) => (
             <Reveal key={pkg.id} delayMs={index * 100}>
-              <div
-                className={`flex h-full flex-col justify-between rounded-xl border p-6 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-lg ${
-                  pkg.popular
-                    ? "border-primary bg-mint-soft/60 shadow-sm ring-1 ring-primary"
-                    : "border-border bg-card"
-                }`}
+              <SpotlightCard
+                highlighted={pkg.popular}
+                className="h-full p-6 hover:-translate-y-1.5 hover:shadow-lg"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
@@ -75,7 +73,7 @@ export function PackagesSection() {
                 >
                   {pkg.ctaLabel}
                 </Link>
-              </div>
+              </SpotlightCard>
             </Reveal>
           ))}
         </div>

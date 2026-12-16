@@ -70,7 +70,7 @@ export function HeroSection() {
 
         {/* Centerpiece Digital Inverter AC Unit + Interactive Callouts */}
         <div className="animate-fade-up-2 relative mx-auto mt-10 max-w-3xl">
-          <div className="relative mx-auto max-w-xl rounded-3xl border border-primary/40 bg-gradient-to-b from-[#f8f8f8] to-[#dcdcdc] p-3.5 text-[#141414] shadow-[0_24px_70px_rgba(217,78,26,0.22)]">
+          <div className="relative mx-auto max-w-xl rounded-3xl border border-primary/40 bg-gradient-to-b from-[#f8f8f8] to-[#dcdcdc] p-3.5 text-[#141414] shadow-[0_24px_70px_color-mix(in_srgb,var(--primary)_24%,transparent)]">
             {/* Dark LED display panel */}
             <div className="rounded-2xl border border-primary/50 bg-[#101010] px-6 py-5 text-[#fff9f7] sm:px-9 sm:py-6">
               <div className="flex items-center justify-between">

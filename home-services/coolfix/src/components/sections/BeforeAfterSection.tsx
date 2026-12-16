@@ -132,7 +132,7 @@ export function BeforeAfterSection() {
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-y-0 -translate-x-1/2"
                 >
-                  <div className="h-full w-0.5 bg-primary-glow shadow-[0_0_12px_rgba(255,123,75,0.9)]" />
+                  <div className="h-full w-0.5 bg-primary-glow shadow-[0_0_12px_var(--primary-glow)]" />
                   <div className="absolute top-1/2 left-1/2 flex h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-primary-glow bg-background/95 text-foreground shadow-lg">
                     <ChevronLeftIcon className="h-3.5 w-3.5 text-primary-glow" />
                     <ChevronRightIcon className="h-3.5 w-3.5 text-primary-glow" />

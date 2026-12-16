@@ -13,19 +13,20 @@ import {
   SunIcon,
 } from "./Icons";
 import {
-  getThemeSnapshot,
-  selectThemeById,
+  getThemeModeSnapshot,
+  setThemeMode,
   subscribeTheme,
+  type ThemeMode,
 } from "./ThemePreviewBar";
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const activeThemeId = useSyncExternalStore(
+  const activeMode = useSyncExternalStore(
     subscribeTheme,
-    getThemeSnapshot,
-    () => "ember"
+    getThemeModeSnapshot,
+    () => "dark" as ThemeMode
   );
-  const isLight = activeThemeId === "arctic";
+  const isLight = activeMode === "light";
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/80 bg-background/90 backdrop-blur-md">
@@ -56,7 +57,7 @@ export function Navbar() {
         <div className="flex items-center gap-2.5">
           <button
             type="button"
-            onClick={() => selectThemeById(isLight ? "ember" : "arctic")}
+            onClick={() => setThemeMode(isLight ? "dark" : "light")}
             aria-label={
               isLight ? "Switch to dark mode" : "Switch to light mode"
             }
