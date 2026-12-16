@@ -1,0 +1,73 @@
+<svg viewBox="0 0 1600 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="metalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BCC3CC"/>
+      <stop offset="45%" stop-color="#F2F4F7"/>
+      <stop offset="75%" stop-color="#9CA4AE"/>
+      <stop offset="100%" stop-color="#767E88"/>
+    </linearGradient>
+    <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B939D"/>
+      <stop offset="40%" stop-color="#ECEFF3"/>
+      <stop offset="75%" stop-color="#A8B0BA"/>
+      <stop offset="100%" stop-color="#707882"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8E7540"/>
+      <stop offset="40%" stop-color="#E2C783"/>
+      <stop offset="75%" stop-color="#B0934D"/>
+      <stop offset="100%" stop-color="#745D2F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="220" fill="#FFFFFF"/>
+
+  <!-- 1. Open-end wrench -->
+  <g transform="translate(80, 15)">
+    <path d="M35 0H105V205H35V0Z" fill="url(#metalH)"/>
+    <path d="M12 45C12 18 38 0 70 0C102 0 128 18 128 45C128 72 108 95 92 105V205H48V105C32 95 12 72 12 45Z" fill="url(#metalH)" stroke="#7F8791" stroke-width="2"/>
+    <path d="M46 0H94V54C94 64 83 72 70 72C57 72 46 64 46 54V0Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- 2. Braided supply line & nut -->
+  <g transform="translate(320, 0)">
+    <rect x="28" y="88" width="44" height="132" fill="#C4C9D0" stroke="#89909A" stroke-width="2"/>
+    <g stroke="#7C838C" stroke-width="2" opacity="0.55">
+      <path d="M28 98L72 128M28 118L72 148M28 138L72 168M28 158L72 188M28 178L72 208"/>
+      <path d="M72 98L28 128M72 118L28 148M72 138L28 168M72 158L28 188M72 178L28 208"/>
+    </g>
+    <rect x="20" y="64" width="60" height="26" rx="3" fill="url(#metalH)" stroke="#78808A" stroke-width="2"/>
+    <rect x="14" y="0" width="72" height="64" rx="4" fill="url(#metalH)" stroke="#78808A" stroke-width="2"/>
+    <line x1="34" y1="0" x2="34" y2="64" stroke="#7A828C" stroke-width="2"/>
+    <line x1="66" y1="0" x2="66" y2="64" stroke="#7A828C" stroke-width="2"/>
+  </g>
+
+  <!-- 3. Slip-joint water pump pliers -->
+  <g transform="translate(535, 10)">
+    <path d="M35 88C20 55 40 16 84 8C118 2 148 16 156 38L116 54C102 44 82 48 76 62L92 78L138 60C156 80 152 115 128 132L152 210H108L86 138L62 210H18L52 116C42 108 38 98 35 88Z" fill="url(#metalH)" stroke="#6F7780" stroke-width="2.5"/>
+    <circle cx="88" cy="108" r="14" fill="#9CA4AE" stroke="#5E656E" stroke-width="2"/>
+  </g>
+
+  <!-- 4. Brass compression fitting -->
+  <g transform="translate(865, 22)">
+    <rect x="30" y="0" width="90" height="36" rx="4" fill="url(#brass)" stroke="#6E582B" stroke-width="2"/>
+    <rect x="20" y="36" width="110" height="44" rx="4" fill="url(#brass)" stroke="#6E582B" stroke-width="2"/>
+    <line x1="50" y1="36" x2="50" y2="80" stroke="#6E582B" stroke-width="2"/>
+    <line x1="100" y1="36" x2="100" y2="80" stroke="#6E582B" stroke-width="2"/>
+    <rect x="36" y="80" width="78" height="40" fill="url(#brass)" stroke="#6E582B" stroke-width="2"/>
+    <rect x="44" y="120" width="62" height="78" fill="url(#metalH)" stroke="#757D87" stroke-width="2"/>
+  </g>
+
+  <!-- 5. Box-end wrench -->
+  <g transform="translate(1155, 28)">
+    <circle cx="48" cy="48" r="46" fill="url(#metalH)" stroke="#757D87" stroke-width="2.5"/>
+    <circle cx="48" cy="48" r="24" fill="#FFFFFF" stroke="#858D97" stroke-width="2"/>
+    <rect x="30" y="88" width="36" height="106" fill="url(#metalH)" stroke="#757D87" stroke-width="2"/>
+  </g>
+
+  <!-- 6. Chrome P-trap elbow -->
+  <g transform="translate(1360, 0)">
+    <path d="M52 220V110C52 60 88 24 140 24H240V92H140C124 92 116 100 116 116V220H52Z" fill="url(#metalV)" stroke="#737B85" stroke-width="2.5"/>
+    <rect x="38" y="6" width="108" height="24" rx="4" fill="url(#metalH)" stroke="#737B85" stroke-width="2"/>
+  </g>
+</svg>

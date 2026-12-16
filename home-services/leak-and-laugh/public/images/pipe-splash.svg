@@ -1,0 +1,199 @@
+<svg viewBox="0 0 700 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Vertical pipe cylindrical chrome shading -->
+    <linearGradient id="cylV" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5E6670"/>
+      <stop offset="18%" stop-color="#9CA5B0"/>
+      <stop offset="34%" stop-color="#F6F8FB"/>
+      <stop offset="50%" stop-color="#CFD6DF"/>
+      <stop offset="72%" stop-color="#79828D"/>
+      <stop offset="88%" stop-color="#E4E9EF"/>
+      <stop offset="100%" stop-color="#4F565F"/>
+    </linearGradient>
+
+    <!-- Horizontal pipe cylindrical chrome shading -->
+    <linearGradient id="cylH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5E6670"/>
+      <stop offset="20%" stop-color="#A6AFB9"/>
+      <stop offset="36%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#C8CFD8"/>
+      <stop offset="76%" stop-color="#747D88"/>
+      <stop offset="90%" stop-color="#DCE2E9"/>
+      <stop offset="100%" stop-color="#4C535C"/>
+    </linearGradient>
+
+    <!-- U-bend radial cylindrical chrome shading -->
+    <radialGradient id="uBendGrad" cx="350" cy="300" r="245" gradientUnits="userSpaceOnUse">
+      <stop offset="48%" stop-color="#5A626C"/>
+      <stop offset="58%" stop-color="#B9C1CB"/>
+      <stop offset="68%" stop-color="#F8FAFC"/>
+      <stop offset="78%" stop-color="#C2C9D2"/>
+      <stop offset="88%" stop-color="#717A85"/>
+      <stop offset="96%" stop-color="#DCE1E8"/>
+      <stop offset="100%" stop-color="#4C535B"/>
+    </radialGradient>
+
+    <!-- Slip-joint nut metallic shading -->
+    <linearGradient id="nutGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4C535B"/>
+      <stop offset="20%" stop-color="#B0B8C2"/>
+      <stop offset="38%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#9BA4AF"/>
+      <stop offset="82%" stop-color="#E4E8EE"/>
+      <stop offset="100%" stop-color="#454B53"/>
+    </linearGradient>
+
+    <!-- Brass/steel cleanout plug -->
+    <linearGradient id="plugGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5E9EF"/>
+      <stop offset="50%" stop-color="#8C949F"/>
+      <stop offset="100%" stop-color="#535A63"/>
+    </linearGradient>
+
+    <!-- Layered water gradients -->
+    <linearGradient id="waterBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9AD8F5" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#3BA3DC" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="waterFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7F1FC" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#76CAEE" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#2D96D2" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="dropGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5F6FE"/>
+      <stop offset="55%" stop-color="#72C8EE"/>
+      <stop offset="100%" stop-color="#2E94CE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="700" height="680" fill="#FFFFFF"/>
+
+  <!-- Back water splash fan behind the U-bend -->
+  <path
+    d="M84 405C110 345 140 315 165 340C188 362 190 420 240 442C290 464 410 462 460 440C510 418 525 345 555 320C585 295 615 335 630 390C600 455 520 515 355 522C195 528 115 470 84 405Z"
+    fill="url(#waterBack)"
+  />
+
+  <!-- Left vertical tailpiece -->
+  <rect x="142" y="12" width="96" height="290" fill="url(#cylV)" stroke="#555C65" stroke-width="2"/>
+  <!-- Top tailpiece rim -->
+  <rect x="134" y="8" width="112" height="14" rx="4" fill="url(#nutGrad)" stroke="#4C535C" stroke-width="2"/>
+
+  <!-- U-bend tube (drawn with concentric outer & inner contour for true radial chrome shading) -->
+  <path
+    d="M142 300C142 418 232 504 350 504C468 504 558 418 558 300V242H462V300C462 364 412 408 350 408C288 408 238 364 238 300Z"
+    fill="url(#uBendGrad)"
+    stroke="#555C65"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner specular curve highlight along the U-bend -->
+  <path
+    d="M172 300C172 400 248 474 350 474C452 474 528 400 528 300"
+    stroke="#FFFFFF"
+    stroke-opacity="0.65"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+
+  <!-- Right horizontal wall arm -->
+  <rect x="492" y="160" width="194" height="96" fill="url(#cylH)" stroke="#555C65" stroke-width="2"/>
+  <!-- 90-degree elbow crown connecting vertical riser to horizontal wall arm -->
+  <path
+    d="M462 246V214C462 184 486 160 516 160H540V256H462Z"
+    fill="url(#cylV)"
+    stroke="#555C65"
+    stroke-width="2"
+  />
+  <!-- Wall escutcheon flange on right -->
+  <rect x="664" y="138" width="22" height="140" rx="5" fill="url(#cylH)" stroke="#4D545D" stroke-width="2"/>
+
+  <!-- Left slip-joint compression nut + knurled grip ridges -->
+  <rect x="130" y="96" width="120" height="34" rx="6" fill="url(#nutGrad)" stroke="#4A515A" stroke-width="2"/>
+  <g stroke="#4E555E" stroke-width="2" opacity="0.65">
+    <line x1="150" y1="98" x2="150" y2="128"/>
+    <line x1="168" y1="98" x2="168" y2="128"/>
+    <line x1="190" y1="98" x2="190" y2="128"/>
+    <line x1="212" y1="98" x2="212" y2="128"/>
+    <line x1="230" y1="98" x2="230" y2="128"/>
+  </g>
+  <!-- Rubber gasket ring under left nut -->
+  <rect x="138" y="130" width="104" height="7" rx="2" fill="#2F343A"/>
+
+  <!-- Right slip-joint compression nut + knurled grip ridges -->
+  <rect x="450" y="242" width="120" height="34" rx="6" fill="url(#nutGrad)" stroke="#4A515A" stroke-width="2"/>
+  <g stroke="#4E555E" stroke-width="2" opacity="0.65">
+    <line x1="470" y1="244" x2="470" y2="274"/>
+    <line x1="488" y1="244" x2="488" y2="274"/>
+    <line x1="510" y1="244" x2="510" y2="274"/>
+    <line x1="532" y1="244" x2="532" y2="274"/>
+    <line x1="550" y1="244" x2="550" y2="274"/>
+  </g>
+  <rect x="458" y="276" width="104" height="7" rx="2" fill="#2F343A"/>
+
+  <!-- Bottom hex cleanout plug -->
+  <rect x="326" y="502" width="48" height="16" rx="3" fill="url(#plugGrad)" stroke="#4A515A" stroke-width="2"/>
+  <line x1="340" y1="502" x2="340" y2="518" stroke="#4A515A" stroke-width="1.5"/>
+  <line x1="360" y1="502" x2="360" y2="518" stroke="#4A515A" stroke-width="1.5"/>
+
+  <!-- Foreground dynamic water splash wrapping under the U-bend -->
+  <path
+    d="M62 422C105 446 155 480 218 498C285 516 392 518 468 494C538 472 595 426 638 380C620 432 588 474 532 508C466 548 378 566 286 556C198 546 116 502 62 422Z"
+    fill="url(#waterFront)"
+  />
+
+  <!-- Side spray wings & white foam crests -->
+  <path
+    d="M95 445C142 478 205 508 278 518C365 530 455 515 530 472C568 450 598 422 618 395"
+    stroke="#FFFFFF"
+    stroke-opacity="0.82"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M150 492C210 526 285 540 365 536C440 532 505 505 556 468"
+    stroke="#FFFFFF"
+    stroke-opacity="0.6"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Left & right splash arcs -->
+  <path
+    d="M118 415C86 382 74 345 88 312C94 342 110 370 135 396Z"
+    fill="url(#dropGrad)"
+    opacity="0.85"
+  />
+  <path
+    d="M578 408C612 372 628 332 616 296C606 328 588 358 560 388Z"
+    fill="url(#dropGrad)"
+    opacity="0.85"
+  />
+
+  <!-- Teardrop falling droplets & mist -->
+  <g fill="url(#dropGrad)">
+    <path d="M128 505C128 505 117 522 117 529C117 535 122 540 128 540C134 540 139 535 139 529C139 522 128 505 128 505Z"/>
+    <path d="M184 542C184 542 175 556 175 562C175 567 179 571 184 571C189 571 193 567 193 562C193 556 184 542 184 542Z"/>
+    <path d="M254 570C254 570 244 587 244 594C244 600 248 605 254 605C260 605 264 600 264 594C264 587 254 570 254 570Z"/>
+    <path d="M350 578C350 578 338 598 338 606C338 613 343 619 350 619C357 619 362 613 362 606C362 598 350 578 350 578Z"/>
+    <path d="M446 566C446 566 436 583 436 590C436 596 440 601 446 601C452 601 456 596 456 590C456 583 446 566 446 566Z"/>
+    <path d="M528 532C528 532 518 549 518 556C518 562 522 567 528 567C534 567 538 562 538 556C538 549 528 532 528 532Z"/>
+    <path d="M594 484C594 484 585 498 585 504C585 509 589 513 594 513C599 513 603 509 603 504C603 498 594 484 594 484Z"/>
+  </g>
+
+  <!-- Fine mist droplets -->
+  <g fill="#7CCCEE" opacity="0.8">
+    <circle cx="96" cy="488" r="5"/>
+    <circle cx="152" cy="566" r="4"/>
+    <circle cx="218" cy="596" r="6"/>
+    <circle cx="302" cy="616" r="5"/>
+    <circle cx="398" cy="612" r="5.5"/>
+    <circle cx="486" cy="590" r="4.5"/>
+    <circle cx="566" cy="542" r="5"/>
+    <circle cx="628" cy="456" r="4"/>
+    <circle cx="72" cy="368" r="4"/>
+    <circle cx="642" cy="338" r="4.5"/>
+  </g>
+</svg>
