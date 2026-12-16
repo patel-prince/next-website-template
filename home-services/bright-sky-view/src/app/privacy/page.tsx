@@ -1,0 +1,20 @@
+import type { Metadata } from "next";
+import { SITE } from "@/data/site";
+
+export const metadata: Metadata = {
+  title: `Privacy Policy | ${SITE.brandName}`,
+};
+
+export default function PrivacyPage() {
+  return (
+    <section className="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+      <h1 className="font-display text-3xl font-bold text-[var(--text-primary)] uppercase">
+        Privacy Policy
+      </h1>
+      <p className="mt-4 text-sm leading-relaxed text-[var(--text-muted)]">
+        {SITE.brandName} collects only the contact details you submit when
+        requesting a roof survey or skylight estimate.
+      </p>
+    </section>
+  );
+}

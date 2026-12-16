@@ -1,0 +1,35 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C96A42"/>
+      <stop offset="55%" stop-color="#A84C29"/>
+      <stop offset="100%" stop-color="#7D351A"/>
+    </linearGradient>
+    <linearGradient id="skyT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7E2EB"/>
+      <stop offset="100%" stop-color="#F2EFE8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#skyT)"/>
+  <!-- Left tiled slope -->
+  <polygon points="0,380 420,120 420,600 0,600" fill="url(#terraGrad)"/>
+  <!-- Right tiled slope -->
+  <polygon points="420,120 800,340 800,600 420,600" fill="#8F3F21"/>
+  <!-- Scalloped clay tile courses -->
+  <g stroke="#5F2511" stroke-opacity="0.4" stroke-width="3">
+    <path d="M20 410L410 170M0 475L410 225M0 540L410 280M40 590L410 345M150 600L410 420"/>
+    <path d="M430 170L790 380M430 225L790 440M430 280L790 500M430 345L790 560"/>
+  </g>
+  <!-- Ornamental ridge cap tiles & finial -->
+  <rect x="404" y="105" width="32" height="495" rx="8" fill="#B85631" stroke="#6E2D15" stroke-width="3"/>
+  <g fill="#CA6B44" stroke="#6E2D15" stroke-width="2">
+    <circle cx="420" cy="112" r="14"/>
+    <polygon points="408,95 420,68 432,95"/>
+    <rect x="405" y="170" width="30" height="16" rx="4"/>
+    <rect x="405" y="230" width="30" height="16" rx="4"/>
+    <rect x="405" y="290" width="30" height="16" rx="4"/>
+    <rect x="405" y="350" width="30" height="16" rx="4"/>
+    <rect x="405" y="410" width="30" height="16" rx="4"/>
+    <rect x="405" y="470" width="30" height="16" rx="4"/>
+  </g>
+</svg>

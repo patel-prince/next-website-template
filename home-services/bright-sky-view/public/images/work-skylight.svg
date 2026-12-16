@@ -1,0 +1,28 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyWindow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87B8DE"/>
+      <stop offset="100%" stop-color="#E4F1FA"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF7E2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFF7E2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#2A2724"/>
+  <!-- Vaulted timber & plaster ceiling -->
+  <polygon points="0,0 800,0 800,600 0,600" fill="#EDE7DC"/>
+  <polygon points="0,0 240,0 130,600 0,600" fill="#D9D0C1"/>
+  <polygon points="560,0 800,0 800,600 670,600" fill="#D9D0C1"/>
+  <!-- Timber rafters -->
+  <rect x="210" y="0" width="26" height="600" fill="#7D5C3E"/>
+  <rect x="564" y="0" width="26" height="600" fill="#7D5C3E"/>
+  <!-- Skylight shaft -->
+  <polygon points="265,95 535,95 575,385 225,385" fill="#F8F5EE" stroke="#C7BEB0" stroke-width="4"/>
+  <polygon points="285,115 515,115 542,355 258,355" fill="url(#skyWindow)" stroke="#2F3338" stroke-width="10"/>
+  <!-- Cloud -->
+  <ellipse cx="385" cy="215" rx="68" ry="24" fill="#FFFFFF" fill-opacity="0.85"/>
+  <ellipse cx="435" cy="222" rx="45" ry="18" fill="#FFFFFF" fill-opacity="0.8"/>
+  <!-- Daylight beam -->
+  <polygon points="258,355 542,355 645,600 155,600" fill="url(#sunBeam)"/>
+</svg>

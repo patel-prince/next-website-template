@@ -1,0 +1,54 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyS" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7E0E8"/>
+      <stop offset="100%" stop-color="#EEF1F4"/>
+    </linearGradient>
+    <linearGradient id="slateGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48515C"/>
+      <stop offset="100%" stop-color="#2D333B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#skyS)"/>
+  <!-- Tree foliage -->
+  <circle cx="95" cy="180" r="110" fill="#5D6D58"/>
+  <circle cx="715" cy="210" r="95" fill="#4E5D4A"/>
+  <!-- Stone facade -->
+  <rect x="110" y="340" width="580" height="260" fill="#D5C8B4"/>
+  <g fill="#C2B39C" opacity="0.7">
+    <rect x="125" y="365" width="75" height="32" rx="3"/>
+    <rect x="210" y="365" width="90" height="32" rx="3"/>
+    <rect x="145" y="408" width="85" height="32" rx="3"/>
+    <rect x="520" y="370" width="95" height="32" rx="3"/>
+    <rect x="565" y="412" width="85" height="32" rx="3"/>
+  </g>
+  <!-- Slate roof pitch -->
+  <polygon points="70,350 400,115 730,350" fill="url(#slateGrad)"/>
+  <g stroke="#5E6875" stroke-width="2" opacity="0.55">
+    <line x1="160" y1="286" x2="640" y2="286"/>
+    <line x1="215" y1="246" x2="585" y2="246"/>
+    <line x1="270" y1="206" x2="530" y2="206"/>
+    <line x1="325" y1="166" x2="475" y2="166"/>
+  </g>
+  <!-- Chimney -->
+  <rect x="555" y="95" width="58" height="145" fill="#C4B59E" stroke="#9C8D77" stroke-width="3"/>
+  <rect x="548" y="88" width="72" height="14" fill="#A69781"/>
+  <!-- Two dormer windows -->
+  <g>
+    <polygon points="215,245 275,190 335,245" fill="#323841"/>
+    <rect x="228" y="245" width="94" height="92" fill="#F2EFE9"/>
+    <rect x="242" y="258" width="66" height="66" fill="#B8C8D6" stroke="#2D333B" stroke-width="4"/>
+    <line x1="275" y1="258" x2="275" y2="324" stroke="#2D333B" stroke-width="3"/>
+    <line x1="242" y1="291" x2="308" y2="291" stroke="#2D333B" stroke-width="3"/>
+  </g>
+  <g>
+    <polygon points="445,245 505,190 565,245" fill="#323841"/>
+    <rect x="458" y="245" width="94" height="92" fill="#F2EFE9"/>
+    <rect x="472" y="258" width="66" height="66" fill="#B8C8D6" stroke="#2D333B" stroke-width="4"/>
+    <line x1="505" y1="258" x2="505" y2="324" stroke="#2D333B" stroke-width="3"/>
+    <line x1="472" y1="291" x2="538" y2="291" stroke="#2D333B" stroke-width="3"/>
+  </g>
+  <!-- Lower windows -->
+  <rect x="190" y="425" width="110" height="115" fill="#8EA2B2" stroke="#F4F1EA" stroke-width="8"/>
+  <rect x="495" y="425" width="110" height="115" fill="#8EA2B2" stroke="#F4F1EA" stroke-width="8"/>
+</svg>
