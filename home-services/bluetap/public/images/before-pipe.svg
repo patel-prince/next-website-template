@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#0f0e0d" />
+  <!-- Pipe outer wall -->
+  <rect x="40" y="90" width="560" height="240" rx="12" fill="#1a1714" stroke="#3a332b" stroke-width="4" />
+  <!-- Heavy scale, rust, and root buildup inside pipe -->
+  <path d="M44 106C110 132 165 112 220 142C280 174 330 120 395 152C460 184 520 132 596 118V94H44V106Z" fill="#4a3022" />
+  <path d="M44 314C108 278 178 302 248 262C315 224 378 286 442 252C505 218 552 276 596 292V326H44V314Z" fill="#3d271c" />
+  <circle cx="215" cy="212" r="26" fill="#2d1d14" stroke="#6b442d" stroke-width="3" />
+  <circle cx="385" cy="198" r="20" fill="#2d1d14" stroke="#6b442d" stroke-width="3" />
+  <circle cx="485" cy="222" r="24" fill="#2d1d14" stroke="#6b442d" stroke-width="3" />
+  <!-- Restricted trickle -->
+  <path d="M56 205C140 198 220 220 320 208C410 196 500 218 584 206" stroke="#8c5a3c" stroke-width="3" stroke-dasharray="6 8" />
+  <text x="320" y="382" text-anchor="middle" fill="#a89f94" font-family="monospace" font-size="14" font-weight="bold">RESTRICTED FLOW · SCALE &amp; ROOT BUILDUP</text>
+</svg>

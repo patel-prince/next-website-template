@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#0f0e0d" />
+  <!-- Clean restored copper/PEX pipe wall -->
+  <rect x="40" y="90" width="560" height="240" rx="12" fill="#141210" stroke="#d4a359" stroke-width="4" />
+  <rect x="48" y="102" width="544" height="216" rx="6" fill="#0b0a09" stroke="#2c2722" stroke-width="2" />
+  <!-- Smooth laminar flow streams -->
+  <path d="M64 156H576" stroke="#d4a359" stroke-width="3" stroke-opacity="0.7" stroke-linecap="round" />
+  <path d="M64 210H576" stroke="#d4a359" stroke-width="4" stroke-linecap="round" />
+  <path d="M64 264H576" stroke="#d4a359" stroke-width="3" stroke-opacity="0.7" stroke-linecap="round" />
+  <!-- Flow direction chevrons -->
+  <path d="M240 196L258 210L240 224" stroke="#f8f5f0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M390 196L408 210L390 224" stroke="#f8f5f0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="320" y="382" text-anchor="middle" fill="#d4a359" font-family="monospace" font-size="14" font-weight="bold">100% CLEAR BORE · HYDRO-JETTED &amp; RELINED</text>
+</svg>
