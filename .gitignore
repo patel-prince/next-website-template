@@ -1,45 +1,35 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Dependencies
+**/node_modules/
+**/.pnp
+**/.pnp.*
+**/.yarn/*
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+# Testing
+**/coverage/
 
-# testing
-/coverage
+# Next.js build outputs
+**/.next/
+**/out/
+**/build/
 
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
+# Misc
 .DS_Store
 *.pem
 
-# debug
+# Debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
-!.env.example
+# Env files (keep .env.example)
+**/.env*
+!**/.env.example
 
-# next.js auto-generated agent file
-AGENTS.md
+# Vercel
+**/.vercel
 
-# vercel
-.vercel
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# TypeScript & Next.js generated files
+**/*.tsbuildinfo
+**/next-env.d.ts
+**/AGENTS.md
