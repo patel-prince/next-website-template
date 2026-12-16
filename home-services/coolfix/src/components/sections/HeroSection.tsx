@@ -19,7 +19,7 @@ const acModes = [
     modeText: "COOLING",
     fanText: "AUTO",
     airQuality: "PM 2.5 GOOD",
-    streamTint: "from-white/30 via-sky-200/15 to-transparent",
+    streamTint: "from-sky-400/25 via-sky-300/15 to-transparent",
   },
   {
     id: "turbo",
@@ -28,7 +28,7 @@ const acModes = [
     modeText: "TURBO COOL",
     fanText: "HIGH",
     airQuality: "MAX AIRFLOW",
-    streamTint: "from-sky-300/40 via-cyan-200/20 to-transparent",
+    streamTint: "from-cyan-400/35 via-sky-300/20 to-transparent",
   },
   {
     id: "eco",
@@ -37,7 +37,7 @@ const acModes = [
     modeText: "ECO SAVER",
     fanText: "QUIET",
     airQuality: "LOW DRAW",
-    streamTint: "from-emerald-200/25 via-white/10 to-transparent",
+    streamTint: "from-emerald-400/25 via-emerald-300/15 to-transparent",
   },
 ] as const;
 
@@ -72,25 +72,25 @@ export function HeroSection() {
         <div className="animate-fade-up-2 relative mx-auto mt-10 max-w-3xl">
           <div className="relative mx-auto max-w-xl rounded-3xl border border-primary/40 bg-gradient-to-b from-[#f8f8f8] to-[#dcdcdc] p-3.5 text-[#141414] shadow-[0_24px_70px_rgba(217,78,26,0.22)]">
             {/* Dark LED display panel */}
-            <div className="rounded-2xl border border-primary/50 bg-[#101010] px-6 py-5 text-foreground sm:px-9 sm:py-6">
+            <div className="rounded-2xl border border-primary/50 bg-[#101010] px-6 py-5 text-[#fff9f7] sm:px-9 sm:py-6">
               <div className="flex items-center justify-between">
                 <div className="flex items-baseline gap-1.5">
                   <span className="font-mono text-4xl font-semibold tracking-tight transition-all duration-300 sm:text-5xl">
                     {selectedMode.temp}
                   </span>
-                  <span className="font-mono text-sm text-muted-foreground">
+                  <span className="font-mono text-sm text-[#9ca3af]">
                     &deg;C
                   </span>
                 </div>
 
-                <div className="h-10 w-px bg-border" />
+                <div className="h-10 w-px bg-white/15" />
 
                 <div className="space-y-1.5 font-mono text-[11px] sm:text-xs">
-                  <div className="flex items-center gap-2 text-foreground">
+                  <div className="flex items-center gap-2 text-[#fff9f7]">
                     <SnowflakeIcon className="h-3.5 w-3.5 text-primary-glow" />
                     <span>{selectedMode.modeText}</span>
                   </div>
-                  <div className="flex items-center gap-2 text-muted-foreground">
+                  <div className="flex items-center gap-2 text-[#9ca3af]">
                     <FanIcon className="h-3.5 w-3.5 text-primary-glow" />
                     <span>{selectedMode.fanText}</span>
                   </div>
@@ -103,7 +103,7 @@ export function HeroSection() {
 
               {/* Interactive mode presets */}
               <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-3">
-                <span className="font-mono text-[10px] tracking-wider text-muted-foreground uppercase">
+                <span className="font-mono text-[10px] tracking-wider text-[#9ca3af] uppercase">
                   Mode Preset
                 </span>
                 <div className="flex items-center gap-1.5">
@@ -118,7 +118,7 @@ export function HeroSection() {
                         className={`rounded-md px-2.5 py-1 font-mono text-[10px] font-semibold transition-colors ${
                           isSelected
                             ? "bg-primary text-primary-foreground"
-                            : "bg-white/5 text-muted-foreground hover:bg-white/10 hover:text-foreground"
+                            : "bg-white/5 text-[#9ca3af] hover:bg-white/10 hover:text-[#fff9f7]"
                         }`}
                       >
                         {mode.label} {mode.temp}&deg;

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { siteConfig } from "@/data/site";
 import {
   ArrowRightIcon,
@@ -9,10 +9,23 @@ import {
   CoolfixLogoMark,
   GridActionIcon,
   MenuIcon,
+  MoonIcon,
+  SunIcon,
 } from "./Icons";
+import {
+  getThemeSnapshot,
+  selectThemeById,
+  subscribeTheme,
+} from "./ThemePreviewBar";
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const activeThemeId = useSyncExternalStore(
+    subscribeTheme,
+    getThemeSnapshot,
+    () => "ember"
+  );
+  const isLight = activeThemeId === "arctic";
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/80 bg-background/90 backdrop-blur-md">
@@ -41,6 +54,22 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2.5">
+          <button
+            type="button"
+            onClick={() => selectThemeById(isLight ? "ember" : "arctic")}
+            aria-label={
+              isLight ? "Switch to dark mode" : "Switch to light mode"
+            }
+            title={isLight ? "Switch to dark mode" : "Switch to light mode"}
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-surface text-foreground transition-colors hover:border-primary/50"
+          >
+            {isLight ? (
+              <MoonIcon className="h-4 w-4 text-primary-glow" />
+            ) : (
+              <SunIcon className="h-4 w-4 text-primary-glow" />
+            )}
+          </button>
+
           <Link
             href={siteConfig.hero.primaryCta.href}
             className="hidden items-center gap-2 rounded-lg bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary-hover active:scale-95 md:inline-flex"

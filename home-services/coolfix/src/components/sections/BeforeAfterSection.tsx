@@ -119,7 +119,7 @@ export function BeforeAfterSection() {
                 </div>
 
                 {/* Badges */}
-                <span className="pointer-events-none absolute top-3 left-3 rounded-md border border-white/15 bg-background/85 px-2.5 py-1 font-mono text-[10px] font-semibold tracking-wider text-foreground uppercase backdrop-blur-xs">
+                <span className="pointer-events-none absolute top-3 left-3 rounded-md border border-border bg-background/85 px-2.5 py-1 font-mono text-[10px] font-semibold tracking-wider text-foreground uppercase backdrop-blur-xs">
                   Before
                 </span>
                 <span className="pointer-events-none absolute top-3 right-3 rounded-md border border-primary/40 bg-primary/90 px-2.5 py-1 font-mono text-[10px] font-semibold tracking-wider text-primary-foreground uppercase backdrop-blur-xs">

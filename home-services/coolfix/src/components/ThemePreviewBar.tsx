@@ -97,7 +97,7 @@ function applyPreset(preset: ThemePreset) {
   }
 }
 
-function subscribeTheme(callback: () => void) {
+export function subscribeTheme(callback: () => void) {
   window.addEventListener("storage", callback);
   window.addEventListener(THEME_EVENT, callback);
   return () => {
@@ -106,12 +106,23 @@ function subscribeTheme(callback: () => void) {
   };
 }
 
-function getThemeSnapshot() {
+export function getThemeSnapshot() {
   try {
     return window.localStorage.getItem(STORAGE_KEY) ?? "ember";
   } catch {
     return "ember";
   }
+}
+
+export function selectThemeById(presetId: string) {
+  const preset = themePresets.find((p) => p.id === presetId) ?? themePresets[0];
+  try {
+    window.localStorage.setItem(STORAGE_KEY, preset.id);
+    window.dispatchEvent(new Event(THEME_EVENT));
+  } catch {
+    // Ignore storage restrictions
+  }
+  applyPreset(preset);
 }
 
 export function ThemePreviewBar() {
@@ -169,7 +180,7 @@ export function ThemePreviewBar() {
                   <span
                     aria-hidden="true"
                     style={{ backgroundColor: preset.swatch }}
-                    className="h-2.5 w-2.5 rounded-full border border-white/20"
+                    className="h-2.5 w-2.5 rounded-full border border-foreground/20"
                   />
                   <span className="hidden sm:inline">{preset.label}</span>
                 </button>
@@ -195,7 +206,7 @@ export function ThemePreviewBar() {
           <span
             aria-hidden="true"
             style={{ backgroundColor: activePreset.swatch }}
-            className="h-3 w-3 rounded-full border border-white/20"
+            className="h-3 w-3 rounded-full border border-foreground/20"
           />
           <span>Theme</span>
         </button>

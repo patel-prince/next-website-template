@@ -16,11 +16,13 @@ import {
   LuMapPin,
   LuMenu,
   LuMessageCircle,
+  LuMoon,
   LuPhone,
   LuShieldAlert,
   LuShieldCheck,
   LuSnowflake,
   LuStar,
+  LuSun,
   LuThermometer,
   LuWind,
   LuWrench,
@@ -178,4 +180,12 @@ export function MapPinIcon(props: IconBaseProps) {
 
 export function WindIcon(props: IconBaseProps) {
   return <LuWind aria-hidden="true" {...props} />;
+}
+
+export function SunIcon(props: IconBaseProps) {
+  return <LuSun aria-hidden="true" {...props} />;
+}
+
+export function MoonIcon(props: IconBaseProps) {
+  return <LuMoon aria-hidden="true" {...props} />;
 }
