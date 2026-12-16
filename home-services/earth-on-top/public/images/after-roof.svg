@@ -1,0 +1,25 @@
+<svg viewBox="0 0 900 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="copA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9C622E"/>
+      <stop offset="50%" stop-color="#FFAA67"/>
+      <stop offset="100%" stop-color="#DA674A"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="500" fill="#D4E4EC"/>
+  <rect x="80" y="250" width="740" height="250" fill="#F7F6F2"/>
+  <!-- Crisp new slate roof -->
+  <polygon points="40,260 450,80 860,260" fill="#2B4D59"/>
+  <g stroke="#39998E" stroke-opacity="0.35" stroke-width="2">
+    <line x1="120" y1="225" x2="780" y2="225"/>
+    <line x1="190" y1="194" x2="710" y2="194"/>
+    <line x1="260" y1="163" x2="640" y2="163"/>
+    <line x1="330" y1="132" x2="570" y2="132"/>
+  </g>
+  <!-- Exposed white oak porch posts -->
+  <rect x="170" y="268" width="28" height="232" fill="#D5A673"/>
+  <rect x="702" y="268" width="28" height="232" fill="#D5A673"/>
+  <!-- Gleaming copper gutter -->
+  <rect x="40" y="256" width="820" height="14" rx="2" fill="url(#copA)"/>
+  <rect x="680" y="270" width="14" height="230" fill="url(#copA)"/>
+</svg>

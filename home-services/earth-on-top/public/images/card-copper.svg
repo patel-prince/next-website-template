@@ -1,0 +1,15 @@
+<svg viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#874F25"/>
+      <stop offset="50%" stop-color="#D49158"/>
+      <stop offset="100%" stop-color="#70401C"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="#E6E1D8"/>
+  <polygon points="0,240 600,120 600,0 0,0" fill="#3C434B"/>
+  <!-- Copper eaves gutter & fascia -->
+  <polygon points="0,240 600,120 600,152 0,272" fill="url(#cop)"/>
+  <rect x="410" y="150" width="28" height="270" fill="url(#cop)"/>
+  <rect x="402" y="185" width="44" height="14" rx="3" fill="#6F3F1B"/>
+</svg>

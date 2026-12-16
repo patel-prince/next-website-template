@@ -1,0 +1,15 @@
+<svg viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" fill="#DDE6EE"/>
+  <!-- Timber rafters under construction -->
+  <g fill="#D1A26E" stroke="#9C6B3B" stroke-width="2">
+    <polygon points="40,360 300,90 330,115 70,385"/>
+    <polygon points="140,360 400,90 430,115 170,385"/>
+    <polygon points="240,360 500,90 530,115 270,385"/>
+    <rect x="40" y="210" width="520" height="24" rx="2"/>
+    <rect x="80" y="135" width="440" height="20" rx="2"/>
+  </g>
+  <!-- Carpenter -->
+  <circle cx="215" cy="145" r="20" fill="#E6C1A0"/>
+  <path d="M195 140C195 126 235 126 235 140H195Z" fill="#FFFFFF"/>
+  <rect x="190" y="166" width="52" height="68" rx="8" fill="#323940"/>
+</svg>

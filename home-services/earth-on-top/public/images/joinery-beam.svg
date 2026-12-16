@@ -1,0 +1,14 @@
+<svg viewBox="0 0 800 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="420" fill="#EDE6DA"/>
+  <!-- Precision timber joinery & steel bracket -->
+  <rect x="40" y="160" width="720" height="84" fill="#D5A673" stroke="#9D6F40" stroke-width="3"/>
+  <rect x="330" y="20" width="84" height="380" fill="#C79663" stroke="#9D6F40" stroke-width="3"/>
+  <!-- Galvanized steel joinery plate -->
+  <rect x="315" y="145" width="114" height="114" rx="4" fill="#C4CAD0" stroke="#7A828B" stroke-width="3"/>
+  <circle cx="338" cy="168" r="6" fill="#5A6169"/>
+  <circle cx="406" cy="168" r="6" fill="#5A6169"/>
+  <circle cx="338" cy="236" r="6" fill="#5A6169"/>
+  <circle cx="406" cy="236" r="6" fill="#5A6169"/>
+  <!-- Measuring tape -->
+  <rect x="140" y="125" width="240" height="22" rx="3" fill="#E8B931" stroke="#9E7B16" stroke-width="2"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" fill="#D5E0EA"/>
+  <!-- Slate roof & chimney -->
+  <polygon points="0,330 300,110 600,330 600,420 0,420" fill="#3B424A"/>
+  <g stroke="#58616D" stroke-width="2.5">
+    <line x1="40" y1="300" x2="560" y2="300"/>
+    <line x1="95" y1="260" x2="505" y2="260"/>
+    <line x1="150" y1="220" x2="450" y2="220"/>
+    <line x1="205" y1="180" x2="395" y2="180"/>
+  </g>
+  <rect x="245" y="45" width="110" height="145" fill="#9A9FA6" stroke="#6E747C" stroke-width="4"/>
+  <rect x="234" y="38" width="132" height="16" fill="#7D838B"/>
+</svg>
