@@ -1,0 +1,170 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg-page: #141920;
+  --bg-surface: #1b222c;
+  --bg-elevated: #222a36;
+  --card-bg: #1e252e;
+  --border-subtle: #2d3746;
+
+  --text-primary: #f8fafc;
+  --text-muted: #9aa5b5;
+
+  --brand-accent: #f59e0b;
+  --brand-accent-hover: #d97706;
+  --brand-accent-text: #111827;
+  --brand-ink: #fbbf24;
+}
+
+[data-theme="terracotta"] {
+  --brand-accent: #d95d39;
+  --brand-accent-hover: #be4826;
+  --brand-accent-text: #ffffff;
+  --brand-ink: #f07b58;
+}
+
+[data-theme="patina"] {
+  --brand-accent: #14b8a6;
+  --brand-accent-hover: #0d9488;
+  --brand-accent-text: #062825;
+  --brand-ink: #2dd4bf;
+}
+
+[data-theme="brass"] {
+  --brand-accent: #c8a96a;
+  --brand-accent-hover: #b1904f;
+  --brand-accent-text: #141920;
+  --brand-ink: #dfc286;
+}
+
+[data-theme="twilight"] {
+  --brand-accent: #8b5cf6;
+  --brand-accent-hover: #7c3aed;
+  --brand-accent-text: #ffffff;
+  --brand-ink: #a78bfa;
+}
+
+[data-mode="light"] {
+  --bg-page: #f8fafc;
+  --bg-surface: #f1f5f9;
+  --bg-elevated: #e2e8f0;
+  --card-bg: #ffffff;
+  --border-subtle: #cbd5e1;
+
+  --text-primary: #0f172a;
+  --text-muted: #475569;
+  --brand-ink: #b45309;
+}
+
+[data-mode="light"][data-theme="terracotta"] {
+  --brand-ink: #b84220;
+}
+
+[data-mode="light"][data-theme="patina"] {
+  --brand-ink: #0f766e;
+}
+
+[data-mode="light"][data-theme="brass"] {
+  --brand-ink: #8a6d30;
+}
+
+[data-mode="light"][data-theme="twilight"] {
+  --brand-ink: #6d28d9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes heroWordIn {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes brandMarquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-hero-word {
+  animation: heroWordIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-brand-marquee {
+  display: flex;
+  width: max-content;
+  animation: brandMarquee 24s linear infinite;
+}
+
+.group:hover .animate-brand-marquee {
+  animation-play-state: paused;
+}
+
+.card-sheen {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.14) 50%,
+    transparent 65%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.65s ease;
+  pointer-events: none;
+}
+
+.card-sheen:hover {
+  transform: translateY(-3px);
+  border-color: var(--brand-accent);
+  box-shadow: 0 12px 26px -12px
+    color-mix(in srgb, var(--brand-accent) 32%, transparent);
+}
+
+.card-sheen:hover::after {
+  transform: translateX(120%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-word,
+  .animate-brand-marquee {
+    animation: none !important;
+  }
+
+  .card-sheen,
+  .card-sheen::after {
+    transition: none !important;
+  }
+}
