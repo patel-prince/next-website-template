@@ -11,11 +11,44 @@ import {
 } from "@/components/Icons";
 import { siteConfig } from "@/data/site";
 
+const acModes = [
+  {
+    id: "cool",
+    label: "Cool",
+    temp: 24,
+    modeText: "COOLING",
+    fanText: "AUTO",
+    airQuality: "PM 2.5 GOOD",
+    streamTint: "from-white/30 via-sky-200/15 to-transparent",
+  },
+  {
+    id: "turbo",
+    label: "Turbo",
+    temp: 18,
+    modeText: "TURBO COOL",
+    fanText: "HIGH",
+    airQuality: "MAX AIRFLOW",
+    streamTint: "from-sky-300/40 via-cyan-200/20 to-transparent",
+  },
+  {
+    id: "eco",
+    label: "Eco",
+    temp: 26,
+    modeText: "ECO SAVER",
+    fanText: "QUIET",
+    airQuality: "LOW DRAW",
+    streamTint: "from-emerald-200/25 via-white/10 to-transparent",
+  },
+] as const;
+
 export function HeroSection() {
   const { hero } = siteConfig;
   const [activeCallout, setActiveCallout] = useState(hero.callouts[2].id);
+  const [activeModeId, setActiveModeId] =
+    useState<(typeof acModes)[number]["id"]>("cool");
   const selectedCallout =
     hero.callouts.find((c) => c.id === activeCallout) ?? hero.callouts[0];
+  const selectedMode = acModes.find((m) => m.id === activeModeId) ?? acModes[0];
 
   return (
     <section className="relative overflow-hidden border-b border-border bg-background pt-12 pb-16 sm:pt-16 sm:pb-20">
@@ -39,30 +72,59 @@ export function HeroSection() {
         <div className="animate-fade-up-2 relative mx-auto mt-10 max-w-3xl">
           <div className="relative mx-auto max-w-xl rounded-3xl border border-primary/40 bg-gradient-to-b from-[#f8f8f8] to-[#dcdcdc] p-3.5 text-[#141414] shadow-[0_24px_70px_rgba(217,78,26,0.22)]">
             {/* Dark LED display panel */}
-            <div className="flex items-center justify-between rounded-2xl border border-primary/50 bg-[#101010] px-6 py-6 text-foreground sm:px-9 sm:py-7">
-              <div className="flex items-baseline gap-1.5">
-                <span className="font-mono text-4xl font-semibold tracking-tight sm:text-5xl">
-                  24
-                </span>
-                <span className="font-mono text-sm text-muted-foreground">
-                  &deg;C
-                </span>
+            <div className="rounded-2xl border border-primary/50 bg-[#101010] px-6 py-5 text-foreground sm:px-9 sm:py-6">
+              <div className="flex items-center justify-between">
+                <div className="flex items-baseline gap-1.5">
+                  <span className="font-mono text-4xl font-semibold tracking-tight transition-all duration-300 sm:text-5xl">
+                    {selectedMode.temp}
+                  </span>
+                  <span className="font-mono text-sm text-muted-foreground">
+                    &deg;C
+                  </span>
+                </div>
+
+                <div className="h-10 w-px bg-border" />
+
+                <div className="space-y-1.5 font-mono text-[11px] sm:text-xs">
+                  <div className="flex items-center gap-2 text-foreground">
+                    <SnowflakeIcon className="h-3.5 w-3.5 text-primary-glow" />
+                    <span>{selectedMode.modeText}</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-muted-foreground">
+                    <FanIcon className="h-3.5 w-3.5 text-primary-glow" />
+                    <span>{selectedMode.fanText}</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-emerald-400">
+                    <WindIcon className="h-3.5 w-3.5" />
+                    <span>{selectedMode.airQuality}</span>
+                  </div>
+                </div>
               </div>
 
-              <div className="h-10 w-px bg-border" />
-
-              <div className="space-y-1.5 font-mono text-[11px] sm:text-xs">
-                <div className="flex items-center gap-2 text-foreground">
-                  <SnowflakeIcon className="h-3.5 w-3.5 text-primary-glow" />
-                  <span>COOLING</span>
-                </div>
-                <div className="flex items-center gap-2 text-muted-foreground">
-                  <FanIcon className="h-3.5 w-3.5 text-primary-glow" />
-                  <span>AUTO</span>
-                </div>
-                <div className="flex items-center gap-2 text-emerald-400">
-                  <WindIcon className="h-3.5 w-3.5" />
-                  <span>PM 2.5 GOOD</span>
+              {/* Interactive mode presets */}
+              <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-3">
+                <span className="font-mono text-[10px] tracking-wider text-muted-foreground uppercase">
+                  Mode Preset
+                </span>
+                <div className="flex items-center gap-1.5">
+                  {acModes.map((mode) => {
+                    const isSelected = mode.id === activeModeId;
+                    return (
+                      <button
+                        key={mode.id}
+                        type="button"
+                        onClick={() => setActiveModeId(mode.id)}
+                        aria-pressed={isSelected}
+                        className={`rounded-md px-2.5 py-1 font-mono text-[10px] font-semibold transition-colors ${
+                          isSelected
+                            ? "bg-primary text-primary-foreground"
+                            : "bg-white/5 text-muted-foreground hover:bg-white/10 hover:text-foreground"
+                        }`}
+                      >
+                        {mode.label} {mode.temp}&deg;
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
             </div>
@@ -73,11 +135,26 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Animated cool airflow glow */}
+          {/* Animated cool airflow streams + ambient mist */}
           <div
             aria-hidden="true"
-            className="animate-cool-air pointer-events-none mx-auto -mt-1 h-12 w-3/4 bg-gradient-to-b from-white/15 to-transparent blur-xl"
-          />
+            className="pointer-events-none relative mx-auto -mt-1 h-16 max-w-md overflow-hidden"
+          >
+            <div
+              className={`animate-cool-air absolute inset-x-6 top-0 h-12 bg-gradient-to-b ${selectedMode.streamTint} blur-xl transition-colors duration-500`}
+            />
+            <div className="mx-auto grid h-full max-w-xs grid-cols-3 gap-6 px-6">
+              <div
+                className={`animate-cool-stream h-12 rounded-full bg-gradient-to-b ${selectedMode.streamTint} blur-sm`}
+              />
+              <div
+                className={`animate-cool-stream-delayed h-14 rounded-full bg-gradient-to-b ${selectedMode.streamTint} blur-sm`}
+              />
+              <div
+                className={`animate-cool-stream-slow h-12 rounded-full bg-gradient-to-b ${selectedMode.streamTint} blur-sm`}
+              />
+            </div>
+          </div>
 
           {/* Interactive diagnostic callouts */}
           <div className="mt-2 flex flex-wrap items-center justify-center gap-2.5">

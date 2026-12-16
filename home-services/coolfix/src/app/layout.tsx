@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import { Footer } from "@/components/Footer";
+import { MobileEmergencyBar } from "@/components/MobileEmergencyBar";
 import { Navbar } from "@/components/Navbar";
+import { ThemePreviewBar } from "@/components/ThemePreviewBar";
 import { siteConfig } from "@/data/site";
 import "./globals.css";
 
@@ -53,7 +55,7 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-background text-foreground">
+      <body className="flex min-h-full flex-col bg-background pb-16 text-foreground md:pb-0">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-xs focus:font-semibold focus:text-primary-foreground"
@@ -65,6 +67,8 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <ThemePreviewBar />
+        <MobileEmergencyBar />
       </body>
     </html>
   );

@@ -71,6 +71,20 @@ textarea:focus-visible {
   }
 }
 
+@keyframes coolAirStream {
+  0% {
+    opacity: 0;
+    transform: translateY(-4px) scaleY(0.85);
+  }
+  45% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(22px) scaleY(1.15);
+  }
+}
+
 .animate-fade-up {
   animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
@@ -87,6 +101,18 @@ textarea:focus-visible {
   animation: coolAirFlow 5s ease-in-out infinite;
 }
 
+.animate-cool-stream {
+  animation: coolAirStream 2.8s ease-out infinite;
+}
+
+.animate-cool-stream-delayed {
+  animation: coolAirStream 2.8s ease-out 0.9s infinite;
+}
+
+.animate-cool-stream-slow {
+  animation: coolAirStream 3.4s ease-out 1.5s infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -95,7 +121,10 @@ textarea:focus-visible {
   .animate-fade-up,
   .animate-fade-up-1,
   .animate-fade-up-2,
-  .animate-cool-air {
+  .animate-cool-air,
+  .animate-cool-stream,
+  .animate-cool-stream-delayed,
+  .animate-cool-stream-slow {
     animation: none !important;
   }
 }

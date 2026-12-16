@@ -6,6 +6,8 @@ import { isValidServiceId } from "@/lib/booking";
 
 interface ContactFormProps {
   initialService?: string;
+  initialPropertyType?: string;
+  initialMessage?: string;
   minDate?: string;
 }
 
@@ -17,6 +19,8 @@ type FormStatus =
 
 export function ContactForm({
   initialService = "",
+  initialPropertyType = "",
+  initialMessage = "",
   minDate,
 }: ContactFormProps) {
   const validService = isValidServiceId(initialService) ? initialService : "";
@@ -27,12 +31,16 @@ export function ContactForm({
   const [serviceId, setServiceId] = useState(validService);
   const [propertyType, setPropertyType] = useState<
     "residential" | "commercial"
-  >(validService === "commercial" ? "commercial" : "residential");
+  >(
+    initialPropertyType === "commercial" || validService === "commercial"
+      ? "commercial"
+      : "residential"
+  );
   const [urgency, setUrgency] = useState<"emergency" | "scheduled">(
     "scheduled"
   );
   const [preferredDate, setPreferredDate] = useState("");
-  const [message, setMessage] = useState("");
+  const [message, setMessage] = useState(initialMessage);
   const [website, setWebsite] = useState("");
   const [status, setStatus] = useState<FormStatus>({ state: "idle" });
 

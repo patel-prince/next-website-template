@@ -1,7 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
+import { CostEstimator } from "@/components/CostEstimator";
 import { CheckCircleIcon, GridActionIcon } from "@/components/Icons";
 import { Reveal } from "@/components/Reveal";
+import { SpotlightCard } from "@/components/SpotlightCard";
 import { siteConfig } from "@/data/site";
 
 export function PricingSection() {
@@ -29,15 +31,14 @@ export function PricingSection() {
               </h2>
             </div>
 
-            <div className="mt-10 grid gap-5 lg:grid-cols-3">
+            <CostEstimator />
+
+            <div className="mt-8 grid gap-5 lg:grid-cols-3">
               {pricingSection.tiers.map((tier) => (
-                <div
+                <SpotlightCard
                   key={tier.id}
-                  className={`flex flex-col justify-between rounded-xl border p-6 transition-all duration-300 hover:-translate-y-1 ${
-                    tier.popular
-                      ? "border-primary/60 bg-background shadow-[0_12px_40px_rgba(217,78,26,0.12)]"
-                      : "border-border bg-background/75"
-                  }`}
+                  highlighted={tier.popular}
+                  className="p-6 hover:-translate-y-1"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
@@ -90,7 +91,7 @@ export function PricingSection() {
                     <GridActionIcon className="h-3.5 w-3.5" />
                     <span>{tier.ctaLabel}</span>
                   </Link>
-                </div>
+                </SpotlightCard>
               ))}
             </div>
 

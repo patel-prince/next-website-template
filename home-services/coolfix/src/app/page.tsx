@@ -1,3 +1,4 @@
+import { BeforeAfterSection } from "@/components/sections/BeforeAfterSection";
 import { ExperienceSection } from "@/components/sections/ExperienceSection";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { FaultLookupSection } from "@/components/sections/FaultLookupSection";
@@ -43,6 +44,7 @@ export default function HomePage() {
       <HeroSection />
       <ProofStripSection />
       <ExperienceSection />
+      <BeforeAfterSection />
       <ProcessDialSection />
       <TeamSection />
       <FaultLookupSection />

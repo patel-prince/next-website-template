@@ -57,6 +57,13 @@ export interface FaqItem {
   answer: string;
 }
 
+export interface TestimonialItem {
+  quote: string;
+  author: string;
+  role: string;
+  serviceTag: string;
+}
+
 export const siteConfig = {
   name: "COOLFIX",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
@@ -149,6 +156,29 @@ export const siteConfig = {
       ctaLabel: "Get Response Within 60 Min",
       ctaHref: "/contact?service=diagnostic",
     },
+    testimonials: [
+      {
+        quote:
+          "Our upstairs split unit threw an E1 fault at 10 PM in July. Marcus arrived in 42 minutes, traced a loose sensor harness, and had cool air running before midnight.",
+        author: "Maya R.",
+        role: "Homeowner · Residential Repair",
+        serviceTag: "42 min dispatch",
+      },
+      {
+        quote:
+          "COOLFIX manages 18 rooftop units across our retail plaza. Their preventative coil service cut our summer peak draw noticeably and eliminated surprise breakdowns.",
+        author: "Daniel K.",
+        role: "Facilities Director · Retail Plaza",
+        serviceTag: "Commercial SLA",
+      },
+      {
+        quote:
+          "Upfront quote matched the final invoice to the dollar. Clean boot covers, pressure logs emailed right after completion, and zero pushy upsells.",
+        author: "Priya S.",
+        role: "Clinic Operations · Multi-Split",
+        serviceTag: "Verified invoice",
+      },
+    ] satisfies TestimonialItem[],
   },
   experienceSection: {
     tag: "02 - Experience",
@@ -189,6 +219,22 @@ export const siteConfig = {
         detail:
           "Written parts and labor breakdown approved by you before any repair begins.",
       },
+    ],
+  },
+  beforeAfterSection: {
+    tag: "03 - Restoration",
+    title: "See What A Deep Coil Service Fixes",
+    description:
+      "Dust-choked evaporator fins force compressors to run hot and spike power bills. Slide to compare a neglected indoor unit against our pressurized chemical & fin-comb restoration.",
+    beforeImage: "/images/before-coil.jpg",
+    beforeAlt:
+      "Dirty split AC evaporator coil clogged with thick dust and debris",
+    afterImage: "/images/after-coil.jpg",
+    afterAlt:
+      "Clean, freshly serviced split AC evaporator coil with gleaming aluminum fins",
+    metrics: [
+      { value: "+34%", label: "Airflow Restored" },
+      { value: "-18%", label: "Compressor Power Draw" },
     ],
   },
   processSection: {

@@ -11,9 +11,9 @@ export const metadata: Metadata = {
 export default async function ContactPage({
   searchParams,
 }: {
-  searchParams: Promise<{ service?: string }>;
+  searchParams: Promise<{ service?: string; property?: string; note?: string }>;
 }) {
-  const { service } = await searchParams;
+  const { service, property, note } = await searchParams;
   const todayIso = new Date().toISOString().slice(0, 10);
 
   return (
@@ -34,7 +34,12 @@ export default async function ContactPage({
 
         <div className="mt-10 grid gap-8 lg:grid-cols-3">
           <div className="lg:col-span-2">
-            <ContactForm initialService={service} minDate={todayIso} />
+            <ContactForm
+              initialService={service}
+              initialPropertyType={property}
+              initialMessage={note}
+              minDate={todayIso}
+            />
           </div>
 
           <aside className="space-y-5 rounded-2xl border border-border bg-surface p-6">

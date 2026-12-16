@@ -36,6 +36,11 @@ npm run dev
 - `npm run test` — Run Vitest API tests
 - `npm run format:check` — Verify Prettier formatting
 
+## Customization & Demo Assets
+
+- **Business & Copy**: Edit `src/data/site.ts` to update brand name, phone, email, address, pricing tiers, fault codes, and team members.
+- **Demo Photography**: The `.jpg` files in `public/images/` (`experience-*.jpg`, `tech-*.jpg`) are included for demo preview purposes only; replace them with your own licensed photography before launching a client site.
+
 ## Credits
 
 - **Next.js & React** (MIT)

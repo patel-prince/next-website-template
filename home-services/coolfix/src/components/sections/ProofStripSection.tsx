@@ -7,6 +7,7 @@ import {
   StarIcon,
 } from "@/components/Icons";
 import { Reveal } from "@/components/Reveal";
+import { SpotlightCard } from "@/components/SpotlightCard";
 import { siteConfig } from "@/data/site";
 
 export function ProofStripSection() {
@@ -40,7 +41,7 @@ export function ProofStripSection() {
 
             {/* Bento row 1 */}
             <div className="mt-10 grid gap-4 md:grid-cols-12">
-              <div className="flex flex-col justify-between rounded-xl border border-border bg-background/80 p-6 md:col-span-7">
+              <SpotlightCard className="p-6 md:col-span-7">
                 <div>
                   <div className="flex items-center gap-2 text-lg font-semibold text-foreground">
                     <StarIcon className="h-4 w-4 fill-primary text-primary" />
@@ -64,9 +65,9 @@ export function ProofStripSection() {
                     +605 verified invoices
                   </span>
                 </div>
-              </div>
+              </SpotlightCard>
 
-              <div className="flex flex-col justify-between rounded-xl border border-border bg-background/80 p-6 md:col-span-5">
+              <SpotlightCard className="p-6 md:col-span-5">
                 <div className="flex items-center justify-between">
                   <span className="text-lg font-semibold text-primary-glow">
                     {proofSection.coverage.value}
@@ -76,12 +77,12 @@ export function ProofStripSection() {
                 <p className="mt-10 text-xs leading-5 text-muted-foreground">
                   {proofSection.coverage.description}
                 </p>
-              </div>
+              </SpotlightCard>
             </div>
 
             {/* Bento row 2 */}
             <div className="mt-4 grid gap-4 md:grid-cols-3">
-              <div className="flex flex-col justify-between rounded-xl border border-border bg-background/80 p-6">
+              <SpotlightCard className="p-6">
                 <div className="flex h-32 items-center justify-center rounded-lg border border-border/80 bg-surface p-2">
                   <Image
                     src={proofSection.units.imageSrc}
@@ -99,9 +100,9 @@ export function ProofStripSection() {
                     {proofSection.units.description}
                   </p>
                 </div>
-              </div>
+              </SpotlightCard>
 
-              <div className="flex flex-col justify-between rounded-xl border border-border bg-background/80 p-6">
+              <SpotlightCard className="p-6">
                 <div>
                   <h3 className="text-base font-semibold text-foreground">
                     {proofSection.partners.value}
@@ -121,9 +122,9 @@ export function ProofStripSection() {
                     </div>
                   ))}
                 </div>
-              </div>
+              </SpotlightCard>
 
-              <div className="flex flex-col justify-between rounded-xl border border-border bg-background/80 p-6">
+              <SpotlightCard className="p-6">
                 <div>
                   <h3 className="text-base font-semibold text-foreground">
                     {proofSection.emergency.title}
@@ -146,7 +147,44 @@ export function ProofStripSection() {
                   <GridActionIcon className="h-3.5 w-3.5" />
                   <span>{proofSection.emergency.ctaLabel}</span>
                 </Link>
-              </div>
+              </SpotlightCard>
+            </div>
+
+            {/* Verified customer testimonials */}
+            <div className="mt-4 grid gap-4 md:grid-cols-3">
+              {proofSection.testimonials.map((item) => (
+                <SpotlightCard key={item.author} className="p-5">
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <div
+                        className="flex items-center gap-0.5 text-primary"
+                        aria-label="5 out of 5 stars"
+                      >
+                        {Array.from({ length: 5 }).map((_, i) => (
+                          <StarIcon
+                            key={i}
+                            className="h-3.5 w-3.5 fill-primary"
+                          />
+                        ))}
+                      </div>
+                      <span className="rounded-full border border-border bg-surface px-2.5 py-0.5 font-mono text-[10px] text-muted-foreground">
+                        {item.serviceTag}
+                      </span>
+                    </div>
+                    <p className="mt-3 text-xs leading-5 text-foreground/90">
+                      &ldquo;{item.quote}&rdquo;
+                    </p>
+                  </div>
+                  <div className="mt-4 border-t border-border/80 pt-3">
+                    <p className="text-xs font-semibold text-foreground">
+                      {item.author}
+                    </p>
+                    <p className="text-[11px] text-muted-foreground">
+                      {item.role}
+                    </p>
+                  </div>
+                </SpotlightCard>
+              ))}
             </div>
           </div>
         </Reveal>
